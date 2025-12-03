@@ -1,0 +1,85 @@
+/* src/components/FeaturedBrands.css */
+
+.brands-section-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem;
+  /* This negative margin pulls the component up over the hero's bottom padding */
+  margin-top: -40px; 
+  position: relative;
+  z-index: 10;
+}
+
+.brands-container {
+  background-color: #8f868644; /* Dark gray from the image */
+  backdrop-filter: blur(3px); 
+  border-radius: 20px;
+  margin-top: 5rem;
+  padding: 1.5rem 0.1rem 0.5rem;
+  position: relative;
+  width: 100%;
+  max-width: 450px; /* Matches the hero component width */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.search-button {
+  position: absolute;
+  top: -20px; /* Lifts the button slightly above the container */
+  right: 15px;
+  background-color: #0d544cb2; /* Dark teal color */
+  color: white;
+  border: none;
+  border-radius: 50px; /* Pill shape */
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.2s;
+}
+
+.search-button:hover {
+  background-color: #116e63;
+}
+
+.brands-scroll-container {
+  display: flex;
+  overflow-x: auto; /* Key property for horizontal scrolling */
+  gap: 1.5rem; /* Space between each brand item */
+  padding: 0 1.5rem; /* Add padding to the sides */
+  -ms-overflow-style: none;  /* Hides scrollbar on IE and Edge */
+  scrollbar-width: none;  /* Hides scrollbar on Firefox */
+}
+
+/* Hides scrollbar on Chrome, Safari and Opera */
+.brands-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.brand-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* 
+ * FIX: Renamed placeholder to 'brand-logo' and added object-fit
+ * This class now styles the <img> tag directly.
+*/
+.brand-logo {
+  width: 65px;
+  height: 65px;
+  background-color: #d9d9d9; /* This will show if an image is slow to load */
+  border-radius: 50%;
+  margin-bottom: 0.75rem;
+  object-fit: cover; /* Ensures the image covers the circle without distortion */
+}
+
+.brand-name {
+  color: #cccccc; /* Light gray text for readability */
+  font-weight: 500;
+  text-align: center;
+  font-size: 0.9rem;
+  margin: 0;
+}

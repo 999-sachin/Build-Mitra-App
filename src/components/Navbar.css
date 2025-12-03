@@ -1,0 +1,44 @@
+/* src/components/Navbar.css */
+
+/* This wrapper centers the navbar and makes it sticky */
+.navbar-wrapper {
+  padding: 0.5rem;
+  display: flex;
+  justify-content: center;
+
+  /* --- STICKY HEADER CHANGES --- */
+  position: sticky; /* This is the key property */
+  top: 0;           /* It will stick to the very top of the viewport */
+  z-index: 1000;      /* A high z-index ensures it stays on top of all other content */
+  
+  /* This prevents page content from showing through the transparent parts of the wrapper when scrolling */
+  background-color: rgba(0, 0, 0, 0); 
+}
+
+.navbar-img{
+    padding-left: 20px;
+}
+
+/* This styles the main navbar into the pill shape */
+.custom-navbar-pill {
+  background-color: #ffffff3f; /* A dark gray matching the image */
+  border-radius: 30px;       /* This creates the rounded pill shape */
+  padding: 8px 20px;         /* Adjust padding inside the pill */
+  width: 95%;        /* Set a width */
+  height: 50px;
+  max-width: 900px;          /* Set a maximum width */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* By default, NavDropdown adds an arrow (caret). This hides it. */
+.custom-navbar-pill .dropdown-toggle::after {
+  display: none;
+}
+
+/* Optional: Style the dropdown menu that appears on click */
+.custom-navbar-pill .dropdown-menu {
+  border-radius: 15px;
+  border: none;
+  margin-top: 15px !important; /* Adds space between the pill and the menu */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}

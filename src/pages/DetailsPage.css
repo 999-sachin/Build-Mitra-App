@@ -1,0 +1,223 @@
+/* src/pages/DetailsPage.css */
+
+/* Main wrapper to center the content and provide spacing */
+.details-page-wrapper {
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* The main card container */
+.details-card {
+  background-color: #2c2c2e; /* A slightly lighter dark gray for the card */
+  border-radius: 24px;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Top section with image and primary info */
+.details-header {
+  display: flex;
+  gap: 1.25rem; /* Increased gap */
+  align-items: center; /* Vertically center align items */
+  margin-bottom: 1.5rem;
+}
+
+.details-image {
+  width: 100px; /* Larger image */
+  height: 100px;
+  border-radius: 50%; /* Changed to a circle */
+  background-color: #4a4a4a;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.details-info-wrapper {
+  flex-grow: 1;
+}
+
+.details-info-wrapper h1 {
+  font-size: 1.8rem; /* Slightly larger font */
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.rating-reviews {
+  color: #c4c4c4; /* Subtler color for rating */
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.rating-star {
+  color: #FFC107; /* Bright yellow for the star */
+}
+
+.location {
+  color: #c4c4c4;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.specialty {
+  color: #e29696; /* Reddish tone for specialty */
+  font-weight: 600;
+  font-size: 1.05rem; /* Slightly larger */
+}
+
+/* Sections like About, Contact, etc. */
+.details-section {
+  border-top: 1px solid #4a4a4a;
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.details-section h2 {
+  font-size: 0.75rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+.contact-item a {
+  color: #c4c4c4;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+/* Action buttons */
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.action-buttons .btn {
+  flex: 1;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 15px;
+  background-color: #48484a;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  text-decoration: none; /* For <a> tags styled as buttons */
+  display: flex; /* To center icon and text */
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.action-buttons .btn:hover {
+  background-color: #5a5a5c;
+}
+
+/* Related section styling */
+.related-section {
+  width: 100%;
+  max-width: 450px;
+}
+
+.related-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: white;
+  font-weight: 600;
+}
+
+/* --- HORIZONTAL SCROLL CONTAINER --- */
+.related-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding-bottom: 1rem; /* Space for shadows or scrollbar if visible */
+  -ms-overflow-style: none; /* Hides scrollbar on IE and Edge */
+  scrollbar-width: none; /* Hides scrollbar on Firefox */
+}
+/* Hides scrollbar on Chrome, Safari and Opera */
+.related-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+.rating-it {
+  display: inline-flex;       /* horizontal line layout */
+  align-items: center;        /* vertical center everything */
+  gap: 6px;                   /* spacing between star, rating, and location */
+  font-size: 15px;
+  color: #a3a1a1;
+  line-height: 1;             /* ensures text aligns with icon */
+}
+
+.rating-it .rating {
+  color: #FFD700;             /* gold star */
+  display: flex;              /* flex ensures alignment */
+  align-items: center; 
+         /* vertically center SVG */
+}
+
+.rating-it .rating-text {
+  font-weight: 500;
+}
+
+.rating-it .location {
+  font-weight: 700;
+  color: #555;
+}
+
+
+.related-card {
+  flex: 0 0 140px; /* Give cards a fixed width so they don't shrink */
+  background-color: #2c2c2e;
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+  height: 200px;
+}
+
+.related-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.related-card img {
+  width: 70px; /* Slightly larger image */
+  height: 70px;
+  border-radius: 50%;
+  background-color: #4a4a4a;
+  margin-bottom: 0.75rem;
+  object-fit: cover;
+}
+
+.related-card .name {
+  font-weight: 600;
+  font-size: 1rem; /* Larger font */
+  margin-bottom: 0.25rem;
+}
+
+.related-card .specialty {
+  font-size: 0.85rem;
+  color: #aaa;
+}

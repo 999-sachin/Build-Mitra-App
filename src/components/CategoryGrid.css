@@ -1,0 +1,87 @@
+/* Styles for the Category Grid Section */
+.category-grid-section {
+  background-color: #77777a27; /* Dark background for the section */
+  padding: 1.3rem 1rem;
+  text-align: center;
+  border-radius: 20px;
+  margin-top: 2.5rem;
+}
+
+.category-section-title {
+  color: #fff;
+  font-weight: 700;
+  font-size: 2.5rem;
+ 
+  margin-bottom: 1.5rem;
+}
+
+.category-grid {
+  /* --- REVERTED TO GRID LAYOUT --- */
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "materials machines"
+    "professionals professionals";
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.category-card {
+  background-color: #03ccb854; /* Dark teal from the image */
+  border-radius: 20px;
+  padding: 0.5rem 0.1rem;
+  display: flex;
+  /* --- NEW --- */
+  flex-direction: column; /* Stack icon and text vertically */
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  min-height: 100px;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* --- NEW --- */
+.category-icon {
+  color: #f1f1f0a2;
+  height: 35px;
+  margin-bottom: 0.1rem; /* Space between icon and text */
+}
+
+.category-card span {
+  color: #ffffffda;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+/* Assign grid areas */
+.card-materials {
+  grid-area: materials;
+}
+.card-machines {
+  grid-area: machines;
+}
+.card-professionals {
+  grid-area: professionals;
+}
+
+/* Responsive adjustments for smaller screens */
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: 1fr 1fr; /* Create a two-column grid */
+    grid-template-areas:
+      "materials machines"
+      "professionals professionals"; /* Span professionals across both columns */
+  }
+
+  .category-section-title {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,80 @@
+/* src/components/ProfessionalCard.css */
+
+.professional-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.professional-card {
+  background-color: #2c2c2e;
+  border-radius: 20px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.professional-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.professional-image,
+.professional-image-placeholder {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  background-color: #4a4a4a;
+  object-fit: cover;
+}
+
+.professional-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+}
+
+.professional-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+/* This is the gray box containing rating and location */
+.professional-meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(74, 74, 74, 0.7);
+  border-radius: 8px;
+  padding: 0.3rem 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  color: #d1d1d1;
+}
+
+.meta-item.rating {
+  color: #FFC107; /* Yellow for the star and rating */
+}
+
+.professional-specialty {
+  font-size: 1rem;
+  color: #c4c4c4; /* Changed color to match the image */
+  font-weight: 500;
+  margin-top: auto; /* Pushes specialty to the bottom */
+}
